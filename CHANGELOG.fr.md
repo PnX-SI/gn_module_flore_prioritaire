@@ -7,14 +7,20 @@ et ce projet adhère au [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Inédit]
 
+#### 🚀 Added
+
+- Persistance de la recherche de taxon entre les sessions
+
 ### 🐛 Corrigé
+
  - Utilisation du bon paramètre de config dans l'attribut `idList` du composant `pnx-taxonomy` du formulaire d'une zone de prospection.
  - Correction des géométries importées en 3D (avec altitude Z) pour les transformer en 2D
 
-
-
 ### ⚠️ Migration
 
+- ⚠️ Mise à jour des chemins de LICENCE dans pyproject.toml
+- ⚠️ Mise à jour des chemin de traduction 
+- ⚠️ Ajout du champ multiSelect dans pnx-observers
 - Modification de la vue d'"export_ap". Lors de la montée en version du module, re-créer la vue avec le code SQL présent dans [schema.sql](backend/gn_module_priority_flora/migrations/data/schema.sql#L305).
 - Création de la vue d'export "export_zp". Créer la vue avec le code SQL présent dans [schema.sql](backend/gn_module_priority_flora/migrations/data/schema.sql#L367).
 - ⚠️ Until the issue [#3457](https://github.com/PnX-SI/GeoNature/issues/3457) is closed, use the `id_liste` value from `taxonomie.bib_listes` table in config parameter `taxons_list_code`.
