@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 #### 🚀 Added
 
+### 🐛 Fixed
+
+### 🔄 Changed
+
+## [2.4.0] - 2026-12-03
+
+#### 🚀 Added
+
 - Persit taxon input accross sessions
 
 ### 🐛 Fixed

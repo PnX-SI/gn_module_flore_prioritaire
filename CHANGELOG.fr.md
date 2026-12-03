@@ -9,6 +9,14 @@ et ce projet adhère au [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 #### 🚀 Added
 
+### 🐛 Corrigé
+
+### 🔄 Modifié
+
+## [2.4.0] - 2026-12-03
+
+#### 🚀 Added
+
 - Persistance de la recherche de taxon entre les sessions
 
 ### 🐛 Corrigé
@@ -26,7 +34,6 @@ et ce projet adhère au [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - ⚠️ Until the issue [#3457](https://github.com/PnX-SI/GeoNature/issues/3457) is closed, use the `id_liste` value from `taxonomie.bib_listes` table in config parameter `taxons_list_code`.
 In database, also set the same value in the `id_liste` and `code_liste` fields from `taxonomie.bib_listes` table.
 Use `PRIORITY_FLORA` as the default value of the `code_liste` field after resolving the issue mentioned above.
-
 
 ## [2.3.0] - 2024-08-20
 
